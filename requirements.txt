@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+ortools
+geopy
+streamlit
+folium
+streamlit-folium
+requests
+protobuf>=5.26.1,<6.0.0
+cachetools>=5.0.0,<6.0
